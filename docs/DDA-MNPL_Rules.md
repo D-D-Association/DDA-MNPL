@@ -636,3 +636,18 @@ Appendix AおよびAppendix Bに記載する固有名詞は、東京版ではな
 | 道路修理費 | 1 | 所有する各家について40、各ホテルについて115をプール金へ支払う。 |
 | ビューティーコンテスト準優勝 | 1 | 10を受け取る。 |
 | 遺産相続 | 1 | 100を受け取る。 |
+
+
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: 'default'
+  });
+
+  await mermaid.run({
+    querySelector: '.language-mermaid'
+  });
+</script>
