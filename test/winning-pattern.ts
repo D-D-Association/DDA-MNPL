@@ -17,6 +17,7 @@ const games = Number(option('--games', '300'));
 const trials = Number(option('--trials', '400'));
 const roundLimit = Number(option('--rounds', '24'));
 const seedBase = Number(option('--seed', '2026120501'));
+const playerCount = 5;
 const output = resolve(root, option('--output', 'test/results/winning-pattern.json'));
 if (![games, trials, roundLimit, seedBase].every(n => Number.isInteger(n) && n > 0)) throw new Error('Arguments must be positive integers.');
 const checkpoints = [6, 10];
@@ -149,14 +150,14 @@ function bootstrapDifference(differences: number[]) {
 const start = Date.now();
 const observations: Result[] = [];
 const experiments: Result[] = [];
-for (const count of [2, 3, 6]) {
-  for (const level of [5, 10]) {
+for (const count of [playerCount]) {
+  for (const level of [10]) {
     for (let i = 0; i < games; i++) observations.push(run(seedBase + count * 100000 + level * 10000 + i * 31, count, level));
     console.log(JSON.stringify({ type: 'observational', count, level, games, elapsedSeconds: Math.round((Date.now() - start) / 1000) }));
   }
 }
 for (const variant of ['learned10', 'no-build', 'reserve300', 'heuristic'] as Variant[]) {
-  for (let i = 0; i < trials; i++) experiments.push(run(seedBase + 3000000 + i * 31, 3, 10, `p${i % 3}`, variant));
+  for (let i = 0; i < trials; i++) experiments.push(run(seedBase + playerCount * 1000000 + i * 31, playerCount, 10, `p${i % playerCount}`, variant));
   console.log(JSON.stringify({ type: 'intervention', variant, games: trials, elapsedSeconds: Math.round((Date.now() - start) / 1000) }));
 }
 const comparison = ['learned10', 'no-build', 'reserve300', 'heuristic'].map(variant => {
@@ -178,11 +179,11 @@ const comparison = ['learned10', 'no-build', 'reserve300', 'heuristic'].map(vari
 const allRuns = [...observations, ...experiments];
 const report = {
   generatedAt: new Date().toISOString(), nodeVersion: process.version,
-  config: { seedBase, gamesPerCondition: games, interventionTrialsPerVariant: trials,
+  config: { playerCount, seedBase, gamesPerCondition: games, interventionTrialsPerVariant: trials,
     timeLimitTriggeredAtRound: roundLimit, checkpoints, initialCash: 2000, houses: 32, hotels: 12,
     observationSeed: 'seedBase + playerCount * 100000 + level * 10000 + trialIndex * 31',
-    interventionSeed: 'seedBase + 3000000 + trialIndex * 31',
-    focusId: 'p{trialIndex % 3}',
+    interventionSeed: 'seedBase + playerCount * 1000000 + trialIndex * 31',
+    focusId: 'p{trialIndex % playerCount}',
     snapshotTiming: 'At first transition into checkpoint + 1, among games still running; players bankrupt at checkpoint are excluded from associations.',
     winDefinition: 'Each winner receives 1 / numberOfTiedWinners; total win share per game equals one.',
     bootstrap: '10000 paired resamples over whole seed trials; 2.5th/97.5th percentiles; comparison minus unchanged learned10.',
@@ -193,7 +194,7 @@ const report = {
   totalGames: allRuns.length, completedGames: allRuns.filter(p => p.finished).length,
   unfinishedSeeds: allRuns.filter(p => !p.finished).map(p => ({ seed: p.seed, count: p.count, level: p.level, variant: p.variant })),
   elapsedSeconds: (Date.now() - start) / 1000,
-  observationsSummary: [2, 3, 6].flatMap(count => [5, 10].map(level => {
+  observationsSummary: [playerCount].flatMap(count => [10].map(level => {
     const runs = observations.filter(run => run.count === count && run.level === level);
     return { count, level, games: runs.length, completed: runs.filter(p => p.finished).length,
       bankruptPlayers: runs.flatMap(p => p.final).filter(p => p.bankrupt).length,
