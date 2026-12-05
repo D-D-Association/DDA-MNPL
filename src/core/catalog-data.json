@@ -1,0 +1,657 @@
+{
+  "source": "docs/DDA-MNPL_Rules.md",
+  "board": [
+    {
+      "id": 0,
+      "number": 1,
+      "name": "GO",
+      "type": "go"
+    },
+    {
+      "id": 1,
+      "number": 2,
+      "name": "地中海通り",
+      "type": "land",
+      "group": "ブラウン",
+      "price": 60,
+      "buildCost": 50,
+      "rents": [
+        2,
+        10,
+        30,
+        90,
+        160,
+        250
+      ]
+    },
+    {
+      "id": 2,
+      "number": 3,
+      "name": "共同基金",
+      "type": "community"
+    },
+    {
+      "id": 3,
+      "number": 4,
+      "name": "バルティック通り",
+      "type": "land",
+      "group": "ブラウン",
+      "price": 60,
+      "buildCost": 50,
+      "rents": [
+        4,
+        20,
+        60,
+        180,
+        320,
+        450
+      ]
+    },
+    {
+      "id": 4,
+      "number": 5,
+      "name": "所得税",
+      "type": "income-tax"
+    },
+    {
+      "id": 5,
+      "number": 6,
+      "name": "リーディング鉄道",
+      "type": "railroad",
+      "price": 200
+    },
+    {
+      "id": 6,
+      "number": 7,
+      "name": "オリエンタル通り",
+      "type": "land",
+      "group": "ライトブルー",
+      "price": 100,
+      "buildCost": 50,
+      "rents": [
+        6,
+        30,
+        90,
+        270,
+        400,
+        550
+      ]
+    },
+    {
+      "id": 7,
+      "number": 8,
+      "name": "チャンス",
+      "type": "chance"
+    },
+    {
+      "id": 8,
+      "number": 9,
+      "name": "バーモント通り",
+      "type": "land",
+      "group": "ライトブルー",
+      "price": 100,
+      "buildCost": 50,
+      "rents": [
+        6,
+        30,
+        90,
+        270,
+        400,
+        550
+      ]
+    },
+    {
+      "id": 9,
+      "number": 10,
+      "name": "コネチカット通り",
+      "type": "land",
+      "group": "ライトブルー",
+      "price": 120,
+      "buildCost": 50,
+      "rents": [
+        8,
+        40,
+        100,
+        300,
+        450,
+        600
+      ]
+    },
+    {
+      "id": 10,
+      "number": 11,
+      "name": "刑務所／刑務所見学",
+      "type": "jail"
+    },
+    {
+      "id": 11,
+      "number": 12,
+      "name": "セントチャールズプレース",
+      "type": "land",
+      "group": "ピンク",
+      "price": 140,
+      "buildCost": 100,
+      "rents": [
+        10,
+        50,
+        150,
+        450,
+        625,
+        750
+      ]
+    },
+    {
+      "id": 12,
+      "number": 13,
+      "name": "電力会社",
+      "type": "utility",
+      "price": 150
+    },
+    {
+      "id": 13,
+      "number": 14,
+      "name": "ステーツ通り",
+      "type": "land",
+      "group": "ピンク",
+      "price": 140,
+      "buildCost": 100,
+      "rents": [
+        10,
+        50,
+        150,
+        450,
+        625,
+        750
+      ]
+    },
+    {
+      "id": 14,
+      "number": 15,
+      "name": "バージニア通り",
+      "type": "land",
+      "group": "ピンク",
+      "price": 160,
+      "buildCost": 100,
+      "rents": [
+        12,
+        60,
+        180,
+        500,
+        700,
+        900
+      ]
+    },
+    {
+      "id": 15,
+      "number": 16,
+      "name": "ペンシルバニア鉄道",
+      "type": "railroad",
+      "price": 200
+    },
+    {
+      "id": 16,
+      "number": 17,
+      "name": "セントジェームスプレース",
+      "type": "land",
+      "group": "オレンジ",
+      "price": 180,
+      "buildCost": 100,
+      "rents": [
+        14,
+        70,
+        200,
+        550,
+        750,
+        950
+      ]
+    },
+    {
+      "id": 17,
+      "number": 18,
+      "name": "共同基金",
+      "type": "community"
+    },
+    {
+      "id": 18,
+      "number": 19,
+      "name": "テネシー通り",
+      "type": "land",
+      "group": "オレンジ",
+      "price": 180,
+      "buildCost": 100,
+      "rents": [
+        14,
+        70,
+        200,
+        550,
+        750,
+        950
+      ]
+    },
+    {
+      "id": 19,
+      "number": 20,
+      "name": "ニューヨーク通り",
+      "type": "land",
+      "group": "オレンジ",
+      "price": 200,
+      "buildCost": 100,
+      "rents": [
+        16,
+        80,
+        220,
+        600,
+        800,
+        1000
+      ]
+    },
+    {
+      "id": 20,
+      "number": 21,
+      "name": "フリーパーキング",
+      "type": "free-parking"
+    },
+    {
+      "id": 21,
+      "number": 22,
+      "name": "ケンタッキー通り",
+      "type": "land",
+      "group": "レッド",
+      "price": 220,
+      "buildCost": 150,
+      "rents": [
+        18,
+        90,
+        250,
+        700,
+        875,
+        1050
+      ]
+    },
+    {
+      "id": 22,
+      "number": 23,
+      "name": "チャンス",
+      "type": "chance"
+    },
+    {
+      "id": 23,
+      "number": 24,
+      "name": "インディアナ通り",
+      "type": "land",
+      "group": "レッド",
+      "price": 220,
+      "buildCost": 150,
+      "rents": [
+        18,
+        90,
+        250,
+        700,
+        875,
+        1050
+      ]
+    },
+    {
+      "id": 24,
+      "number": 25,
+      "name": "イリノイ通り",
+      "type": "land",
+      "group": "レッド",
+      "price": 240,
+      "buildCost": 150,
+      "rents": [
+        20,
+        100,
+        300,
+        750,
+        925,
+        1100
+      ]
+    },
+    {
+      "id": 25,
+      "number": 26,
+      "name": "B&O鉄道",
+      "type": "railroad",
+      "price": 200
+    },
+    {
+      "id": 26,
+      "number": 27,
+      "name": "アトランティック通り",
+      "type": "land",
+      "group": "イエロー",
+      "price": 260,
+      "buildCost": 150,
+      "rents": [
+        22,
+        110,
+        330,
+        800,
+        975,
+        1150
+      ]
+    },
+    {
+      "id": 27,
+      "number": 28,
+      "name": "ベントノール通り",
+      "type": "land",
+      "group": "イエロー",
+      "price": 260,
+      "buildCost": 150,
+      "rents": [
+        22,
+        110,
+        330,
+        800,
+        975,
+        1150
+      ]
+    },
+    {
+      "id": 28,
+      "number": 29,
+      "name": "水道会社",
+      "type": "utility",
+      "price": 150
+    },
+    {
+      "id": 29,
+      "number": 30,
+      "name": "マービンガーデン",
+      "type": "land",
+      "group": "イエロー",
+      "price": 280,
+      "buildCost": 150,
+      "rents": [
+        24,
+        120,
+        360,
+        850,
+        1025,
+        1200
+      ]
+    },
+    {
+      "id": 30,
+      "number": 31,
+      "name": "刑務所へ行け",
+      "type": "go-to-jail"
+    },
+    {
+      "id": 31,
+      "number": 32,
+      "name": "パシフィック通り",
+      "type": "land",
+      "group": "グリーン",
+      "price": 300,
+      "buildCost": 200,
+      "rents": [
+        26,
+        130,
+        390,
+        900,
+        1100,
+        1275
+      ]
+    },
+    {
+      "id": 32,
+      "number": 33,
+      "name": "ノースキャロライナ通り",
+      "type": "land",
+      "group": "グリーン",
+      "price": 300,
+      "buildCost": 200,
+      "rents": [
+        26,
+        130,
+        390,
+        900,
+        1100,
+        1275
+      ]
+    },
+    {
+      "id": 33,
+      "number": 34,
+      "name": "共同基金",
+      "type": "community"
+    },
+    {
+      "id": 34,
+      "number": 35,
+      "name": "ペンシルバニア通り",
+      "type": "land",
+      "group": "グリーン",
+      "price": 320,
+      "buildCost": 200,
+      "rents": [
+        28,
+        150,
+        450,
+        1000,
+        1200,
+        1400
+      ]
+    },
+    {
+      "id": 35,
+      "number": 36,
+      "name": "ショートライン鉄道",
+      "type": "railroad",
+      "price": 200
+    },
+    {
+      "id": 36,
+      "number": 37,
+      "name": "チャンス",
+      "type": "chance"
+    },
+    {
+      "id": 37,
+      "number": 38,
+      "name": "パークプレース",
+      "type": "land",
+      "group": "ダークブルー",
+      "price": 350,
+      "buildCost": 200,
+      "rents": [
+        35,
+        175,
+        500,
+        1100,
+        1300,
+        1500
+      ]
+    },
+    {
+      "id": 38,
+      "number": 39,
+      "name": "物品税",
+      "type": "luxury-tax"
+    },
+    {
+      "id": 39,
+      "number": 40,
+      "name": "ボードウォーク",
+      "type": "land",
+      "group": "ダークブルー",
+      "price": 400,
+      "buildCost": 200,
+      "rents": [
+        50,
+        200,
+        600,
+        1400,
+        1700,
+        2000
+      ]
+    }
+  ],
+  "chance": [
+    {
+      "id": "chance-1-1",
+      "name": "ボードウォークへ進む",
+      "description": "ボードウォークへ移動し、移動先のマス効果を処理する。"
+    },
+    {
+      "id": "chance-2-1",
+      "name": "GOへ進む",
+      "description": "GOへ移動し、「4.1 GO」に従って受取額を決定する。"
+    },
+    {
+      "id": "chance-3-1",
+      "name": "イリノイ通りへ進む",
+      "description": "イリノイ通りへ移動する。途中でGOを通過した場合は200を受け取り、移動先のマス効果を処理する。"
+    },
+    {
+      "id": "chance-4-1",
+      "name": "セントチャールズプレースへ進む",
+      "description": "セントチャールズプレースへ移動する。途中でGOを通過した場合は200を受け取り、移動先のマス効果を処理する。"
+    },
+    {
+      "id": "chance-5-1",
+      "name": "最寄りの鉄道へ進む",
+      "description": "最寄りの鉄道へ移動する。所有者がいなければ銀行から購入できる。所有者がいる場合は通常使用料の2倍を支払う。"
+    },
+    {
+      "id": "chance-5-2",
+      "name": "最寄りの鉄道へ進む",
+      "description": "最寄りの鉄道へ移動する。所有者がいなければ銀行から購入できる。所有者がいる場合は通常使用料の2倍を支払う。"
+    },
+    {
+      "id": "chance-6-1",
+      "name": "最寄りの公共会社へ進む",
+      "description": "最寄りの水道会社または電力会社へ移動する。所有者がいなければ銀行から購入できる。所有者がいる場合はダイスを振り、出目の合計の10倍を支払う。"
+    },
+    {
+      "id": "chance-7-1",
+      "name": "銀行から配当金を受け取る",
+      "description": "銀行から50を受け取る。"
+    },
+    {
+      "id": "chance-8-1",
+      "name": "刑務所から釈放",
+      "description": "釈放カードとして使用できる。"
+    },
+    {
+      "id": "chance-9-1",
+      "name": "3マス戻る",
+      "description": "3マス戻り、移動先のマス効果を処理する。"
+    },
+    {
+      "id": "chance-10-1",
+      "name": "刑務所へ行く",
+      "description": "GOを通過せず、200を受け取らずに、刑務所へ直接移動する。"
+    },
+    {
+      "id": "chance-11-1",
+      "name": "所有物件を一斉修理",
+      "description": "所有する各家について25、各ホテルについて100をプール金へ支払う。"
+    },
+    {
+      "id": "chance-12-1",
+      "name": "スピード違反金",
+      "description": "プール金へ15を支払う。"
+    },
+    {
+      "id": "chance-13-1",
+      "name": "リーディング鉄道へ進む",
+      "description": "リーディング鉄道へ移動する。途中でGOを通過した場合は200を受け取り、移動先のマス効果を処理する。"
+    },
+    {
+      "id": "chance-14-1",
+      "name": "議長に選出",
+      "description": "自分以外の各プレイヤーへ50ずつ支払う。"
+    },
+    {
+      "id": "chance-15-1",
+      "name": "建物ローン満期",
+      "description": "150を受け取る。"
+    }
+  ],
+  "community": [
+    {
+      "id": "community-1-1",
+      "name": "GOへ進む",
+      "description": "GOへ移動し、「4.1 GO」に従って受取額を決定する。"
+    },
+    {
+      "id": "community-2-1",
+      "name": "銀行のミス",
+      "description": "200を受け取る。"
+    },
+    {
+      "id": "community-3-1",
+      "name": "医者代",
+      "description": "プール金へ50を支払う。"
+    },
+    {
+      "id": "community-4-1",
+      "name": "株式売却",
+      "description": "50を受け取る。"
+    },
+    {
+      "id": "community-5-1",
+      "name": "刑務所から釈放",
+      "description": "釈放カードとして使用できる。"
+    },
+    {
+      "id": "community-6-1",
+      "name": "刑務所へ行く",
+      "description": "GOを通過せず、200を受け取らずに、刑務所へ直接移動する。"
+    },
+    {
+      "id": "community-7-1",
+      "name": "休暇積立金の満期",
+      "description": "100を受け取る。"
+    },
+    {
+      "id": "community-8-1",
+      "name": "所得税の還付",
+      "description": "20を受け取る。"
+    },
+    {
+      "id": "community-9-1",
+      "name": "誕生日",
+      "description": "自分以外の各プレイヤーから10ずつ受け取る。"
+    },
+    {
+      "id": "community-10-1",
+      "name": "生命保険の満期",
+      "description": "100を受け取る。"
+    },
+    {
+      "id": "community-11-1",
+      "name": "入院費",
+      "description": "プール金へ100を支払う。"
+    },
+    {
+      "id": "community-12-1",
+      "name": "学費",
+      "description": "プール金へ50を支払う。"
+    },
+    {
+      "id": "community-13-1",
+      "name": "コンサルタント料",
+      "description": "25を受け取る。"
+    },
+    {
+      "id": "community-14-1",
+      "name": "道路修理費",
+      "description": "所有する各家について40、各ホテルについて115をプール金へ支払う。"
+    },
+    {
+      "id": "community-15-1",
+      "name": "ビューティーコンテスト準優勝",
+      "description": "10を受け取る。"
+    },
+    {
+      "id": "community-16-1",
+      "name": "遺産相続",
+      "description": "100を受け取る。"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "model": "one-dice-phase-v2",
+  "random": "Mulberry32",
+  "seed": 20261129,
+  "trialsPerDistance": 1000000,
+  "totalTrials": 11000000,
+  "rows": [
+    {
+      "distance": 1,
+      "startSpaceNumber": 40,
+      "startSpace": "ボードウォーク",
+      "simulation": {
+        "seed": 2667729072,
+        "trials": 1000000,
+        "counts": [
+          986504,
+          13490,
+          6,
+          0
+        ],
+        "successProbability": 0.013495999999999952,
+        "meanJG": 0.013502,
+        "meanDiceJG": 0.000011,
+        "meanCardJG": 0.013491,
+        "ordinaryJGReceipts": 5.4008,
+        "declaredJGReceiptsLessFee": -89.19839999999999,
+        "incrementalEV": -94.5992,
+        "incrementalStandardError": 0.046185208589260396,
+        "incremental95HalfWidth": 0.09052134545342033
+      },
+      "enumeration": {
+        "distribution": [
+          0.9863933949145879,
+          0.013600407080717095,
+          0.000006198004696991972,
+          0
+        ],
+        "successProbability": 0.013606605085414086,
+        "meanJG": 0.013612803090111078,
+        "incrementalEV": -94.55487876395557,
+        "phaseStates": 369
+      },
+      "noCards": {
+        "distribution": [
+          1.0000000000000002,
+          0,
+          0,
+          0
+        ],
+        "successProbability": 0,
+        "meanJG": 0,
+        "incrementalEV": -100,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.9854828396748596,
+          0.014510121562958129,
+          0.000007038762182795103,
+          0
+        ],
+        "successProbability": 0.014517160325140924,
+        "meanJG": 0.01452419908732372,
+        "incrementalEV": -94.1903203650705,
+        "phaseStates": 331
+      }
+    },
+    {
+      "distance": 2,
+      "startSpaceNumber": 39,
+      "startSpace": "物品税",
+      "simulation": {
+        "seed": 1029429883,
+        "trials": 1000000,
+        "counts": [
+          959032,
+          40595,
+          373,
+          0
+        ],
+        "successProbability": 0.040968000000000004,
+        "meanJG": 0.041341,
+        "meanDiceJG": 0.027856,
+        "meanCardJG": 0.013485,
+        "ordinaryJGReceipts": 16.5364,
+        "declaredJGReceiptsLessFee": -66.9272,
+        "incrementalEV": -83.4636,
+        "incrementalStandardError": 0.08037707344457083,
+        "incremental95HalfWidth": 0.1575361691340896
+      },
+      "enumeration": {
+        "distribution": [
+          0.9590097937564324,
+          0.040602416713105924,
+          0.0003872871834990856,
+          5.023469650205762e-7
+        ],
+        "successProbability": 0.040990206243570027,
+        "meanJG": 0.041378498120999155,
+        "incrementalEV": -83.44860075160034,
+        "phaseStates": 163
+      },
+      "noCards": {
+        "distribution": [
+          0.9722222222222225,
+          0.027777777777777783,
+          0,
+          0
+        ],
+        "successProbability": 0.027777777777777783,
+        "meanJG": 0.027777777777777783,
+        "incrementalEV": -88.88888888888889,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.958130770026347,
+          0.041454305201733224,
+          0.00041435321270712216,
+          5.715592135345221e-7
+        ],
+        "successProbability": 0.04186922997365388,
+        "meanJG": 0.04228472630478807,
+        "incrementalEV": -83.08610947808478,
+        "phaseStates": 153
+      }
+    },
+    {
+      "distance": 3,
+      "startSpaceNumber": 38,
+      "startSpace": "パークプレース",
+      "simulation": {
+        "seed": 3683861538,
+        "trials": 1000000,
+        "counts": [
+          930396,
+          69599,
+          5,
+          0
+        ],
+        "successProbability": 0.069604,
+        "meanJG": 0.069609,
+        "meanDiceJG": 0.055783,
+        "meanCardJG": 0.013826,
+        "ordinaryJGReceipts": 27.843600000000002,
+        "declaredJGReceiptsLessFee": -44.312799999999996,
+        "incrementalEV": -72.15639999999999,
+        "incrementalStandardError": 0.10180267335794431,
+        "incremental95HalfWidth": 0.19952957331146615
+      },
+      "enumeration": {
+        "distribution": [
+          0.9308383863590608,
+          0.0691559179832091,
+          0.000005695657731971396,
+          0
+        ],
+        "successProbability": 0.06916161364094106,
+        "meanJG": 0.06916730929867304,
+        "incrementalEV": -72.33307628053078,
+        "phaseStates": 369
+      },
+      "noCards": {
+        "distribution": [
+          0.9444444444444448,
+          0.05555555555555555,
+          0,
+          0
+        ],
+        "successProbability": 0.05555555555555555,
+        "meanJG": 0.05555555555555555,
+        "incrementalEV": -77.77777777777777,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.9299277059844377,
+          0.07006582681259341,
+          0.000006467202969260581,
+          0
+        ],
+        "successProbability": 0.07007229401556267,
+        "meanJG": 0.07007876121853193,
+        "incrementalEV": -71.96849551258722,
+        "phaseStates": 331
+      }
+    },
+    {
+      "distance": 4,
+      "startSpaceNumber": 37,
+      "startSpace": "チャンス",
+      "simulation": {
+        "seed": 2045300717,
+        "trials": 1000000,
+        "counts": [
+          903045,
+          96550,
+          405,
+          0
+        ],
+        "successProbability": 0.09695500000000001,
+        "meanJG": 0.09736,
+        "meanDiceJG": 0.083784,
+        "meanCardJG": 0.013576,
+        "ordinaryJGReceipts": 38.944,
+        "declaredJGReceiptsLessFee": -22.111999999999995,
+        "incrementalEV": -61.056,
+        "incrementalStandardError": 0.11912421691066455,
+        "incremental95HalfWidth": 0.2334791748314398
+      },
+      "enumeration": {
+        "distribution": [
+          0.9026876232424577,
+          0.09691604732867513,
+          0.0003958270819044354,
+          5.023469650205762e-7
+        ],
+        "successProbability": 0.09731237675754459,
+        "meanJG": 0.09770920853337907,
+        "incrementalEV": -60.91631658664837,
+        "phaseStates": 149
+      },
+      "noCards": {
+        "distribution": [
+          0.9158950617283954,
+          0.08410493827160494,
+          0,
+          0
+        ],
+        "successProbability": 0.08410493827160494,
+        "meanJG": 0.08410493827160494,
+        "incrementalEV": -66.35802469135803,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.9018091073878126,
+          0.0977668228928517,
+          0.00042349816012367454,
+          5.715592135345221e-7
+        ],
+        "successProbability": 0.09819089261218891,
+        "meanJG": 0.09861553389073965,
+        "incrementalEV": -60.55378644370414,
+        "phaseStates": 140
+      }
+    },
+    {
+      "distance": 5,
+      "startSpaceNumber": 36,
+      "startSpace": "ショートライン鉄道",
+      "simulation": {
+        "seed": 371214740,
+        "trials": 1000000,
+        "counts": [
+          873923,
+          126076,
+          1,
+          0
+        ],
+        "successProbability": 0.126077,
+        "meanJG": 0.126078,
+        "meanDiceJG": 0.112494,
+        "meanCardJG": 0.013584,
+        "ordinaryJGReceipts": 50.4312,
+        "declaredJGReceiptsLessFee": 0.8623999999999938,
+        "incrementalEV": -49.5688,
+        "incrementalStandardError": 0.1327761714166804,
+        "incremental95HalfWidth": 0.2602365139818102
+      },
+      "enumeration": {
+        "distribution": [
+          0.8736490756773335,
+          0.1263457310119012,
+          0.000005193310766950819,
+          0
+        ],
+        "successProbability": 0.12635092432266815,
+        "meanJG": 0.1263561176334351,
+        "incrementalEV": -49.45755294662596,
+        "phaseStates": 368
+      },
+      "noCards": {
+        "distribution": [
+          0.887345679012346,
+          0.11265432098765431,
+          0,
+          0
+        ],
+        "successProbability": 0.11265432098765431,
+        "meanJG": 0.11265432098765431,
+        "incrementalEV": -54.93827160493828,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.8727321973511718,
+          0.12726190700507284,
+          0.000005895643755726059,
+          0
+        ],
+        "successProbability": 0.12726780264882856,
+        "meanJG": 0.12727369829258428,
+        "incrementalEV": -49.090520682966286,
+        "phaseStates": 330
+      }
+    },
+    {
+      "distance": 6,
+      "startSpaceNumber": 35,
+      "startSpace": "ペンシルバニア通り",
+      "simulation": {
+        "seed": 3027891039,
+        "trials": 1000000,
+        "counts": [
+          847867,
+          151712,
+          421,
+          0
+        ],
+        "successProbability": 0.15213299999999996,
+        "meanJG": 0.152554,
+        "meanDiceJG": 0.140573,
+        "meanCardJG": 0.011981,
+        "ordinaryJGReceipts": 61.0216,
+        "declaredJGReceiptsLessFee": 22.0432,
+        "incrementalEV": -38.9784,
+        "incrementalStandardError": 0.14429048878282016,
+        "incremental95HalfWidth": 0.28280416132600816
+      },
+      "enumeration": {
+        "distribution": [
+          0.8475729783091592,
+          0.15202153748025066,
+          0.0004049818636266522,
+          5.023469650205762e-7
+        ],
+        "successProbability": 0.15242702169084232,
+        "meanJG": 0.15283300824839902,
+        "incrementalEV": -38.86679670064039,
+        "phaseStates": 607
+      },
+      "noCards": {
+        "distribution": [
+          0.858024691358025,
+          0.1419753086419753,
+          0,
+          0
+        ],
+        "successProbability": 0.1419753086419753,
+        "meanJG": 0.1419753086419753,
+        "incrementalEV": -43.20987654320988,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.8468797377204204,
+          0.15268628433751885,
+          0.00043340638284788784,
+          5.715592135345221e-7
+        ],
+        "successProbability": 0.15312026227958028,
+        "meanJG": 0.15355481178085523,
+        "incrementalEV": -38.57807528765791,
+        "phaseStates": 552
+      }
+    },
+    {
+      "distance": 7,
+      "startSpaceNumber": 34,
+      "startSpace": "共同基金",
+      "simulation": {
+        "seed": 1387363590,
+        "trials": 1000000,
+        "counts": [
+          815594,
+          184405,
+          1,
+          0
+        ],
+        "successProbability": 0.18440599999999996,
+        "meanJG": 0.184407,
+        "meanDiceJG": 0.172025,
+        "meanCardJG": 0.012382,
+        "ordinaryJGReceipts": 73.7628,
+        "declaredJGReceiptsLessFee": 47.5256,
+        "incrementalEV": -26.2372,
+        "incrementalStandardError": 0.15512741021712895,
+        "incremental95HalfWidth": 0.30404413704054356
+      },
+      "enumeration": {
+        "distribution": [
+          0.8163525993441381,
+          0.18364689830889913,
+          5.023469650205762e-7,
+          0
+        ],
+        "successProbability": 0.18364740065586416,
+        "meanJG": 0.18364790300282918,
+        "incrementalEV": -26.54083879886832,
+        "phaseStates": 46
+      },
+      "noCards": {
+        "distribution": [
+          0.8286608367626889,
+          0.17133916323731135,
+          0,
+          0
+        ],
+        "successProbability": 0.17133916323731135,
+        "meanJG": 0.17133916323731135,
+        "incrementalEV": -31.46433470507546,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.8155159818842954,
+          0.1844834465564918,
+          5.715592135345221e-7,
+          0
+        ],
+        "successProbability": 0.18448401811570533,
+        "meanJG": 0.18448458967491888,
+        "incrementalEV": -26.206164130032448,
+        "phaseStates": 44
+      }
+    },
+    {
+      "distance": 8,
+      "startSpaceNumber": 33,
+      "startSpace": "ノースキャロライナ通り",
+      "simulation": {
+        "seed": 4035896513,
+        "trials": 1000000,
+        "counts": [
+          843577,
+          155984,
+          439,
+          0
+        ],
+        "successProbability": 0.15642299999999998,
+        "meanJG": 0.156862,
+        "meanDiceJG": 0.144339,
+        "meanCardJG": 0.012523,
+        "ordinaryJGReceipts": 62.7448,
+        "declaredJGReceiptsLessFee": 25.489599999999996,
+        "incrementalEV": -37.2552,
+        "incrementalStandardError": 0.14595037298503685,
+        "incremental95HalfWidth": 0.2860574745808599
+      },
+      "enumeration": {
+        "distribution": [
+          0.8432929040243224,
+          0.15629303837688413,
+          0.00041355525182967,
+          5.023469650205762e-7
+        ],
+        "successProbability": 0.15670709597567883,
+        "meanJG": 0.1571216559214385,
+        "incrementalEV": -37.151337631424596,
+        "phaseStates": 636
+      },
+      "noCards": {
+        "distribution": [
+          0.8541237997256519,
+          0.14587620027434842,
+          0,
+          0
+        ],
+        "successProbability": 0.14587620027434842,
+        "meanJG": 0.14587620027434842,
+        "incrementalEV": -41.649519890260635,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.842559049454259,
+          0.15699778683060592,
+          0.0004425921559225498,
+          5.715592135345221e-7
+        ],
+        "successProbability": 0.157440950545742,
+        "meanJG": 0.1578846858200916,
+        "incrementalEV": -36.84612567196336,
+        "phaseStates": 579
+      }
+    },
+    {
+      "distance": 9,
+      "startSpaceNumber": 32,
+      "startSpace": "パシフィック通り",
+      "simulation": {
+        "seed": 2395369096,
+        "trials": 1000000,
+        "counts": [
+          865896,
+          134085,
+          19,
+          0
+        ],
+        "successProbability": 0.134104,
+        "meanJG": 0.134123,
+        "meanDiceJG": 0.119742,
+        "meanCardJG": 0.014381,
+        "ordinaryJGReceipts": 53.64919999999999,
+        "declaredJGReceiptsLessFee": 7.298399999999987,
+        "incrementalEV": -46.35080000000001,
+        "incrementalStandardError": 0.13633613580742973,
+        "incremental95HalfWidth": 0.2672139159739239
+      },
+      "enumeration": {
+        "distribution": [
+          0.865627199163381,
+          0.13435406887645748,
+          0.00001873196016232282,
+          0
+        ],
+        "successProbability": 0.13437280083661982,
+        "meanJG": 0.13439153279678212,
+        "incrementalEV": -46.24338688128715,
+        "phaseStates": 148
+      },
+      "noCards": {
+        "distribution": [
+          0.8794581618655696,
+          0.12054183813443073,
+          0,
+          0
+        ],
+        "successProbability": 0.12054183813443073,
+        "meanJG": 0.12054183813443073,
+        "incrementalEV": -51.78326474622771,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.8646753951923704,
+          0.13530329381409628,
+          0.000021310993533215752,
+          0
+        ],
+        "successProbability": 0.1353246048076295,
+        "meanJG": 0.1353459158011627,
+        "incrementalEV": -45.86163367953492,
+        "phaseStates": 139
+      }
+    },
+    {
+      "distance": 11,
+      "startSpaceNumber": 30,
+      "startSpace": "マービンガーデン",
+      "simulation": {
+        "seed": 3445036026,
+        "trials": 1000000,
+        "counts": [
+          913810,
+          86170,
+          20,
+          0
+        ],
+        "successProbability": 0.08618999999999999,
+        "meanJG": 0.08621,
+        "meanDiceJG": 0.067784,
+        "meanCardJG": 0.018426,
+        "ordinaryJGReceipts": 34.483999999999995,
+        "declaredJGReceiptsLessFee": -31.03200000000001,
+        "incrementalEV": -65.516,
+        "incrementalStandardError": 0.11229811376361741,
+        "incremental95HalfWidth": 0.22010025850847187
+      },
+      "enumeration": {
+        "distribution": [
+          0.913954975422954,
+          0.08602579026991884,
+          0.000019234307127343396,
+          0
+        ],
+        "successProbability": 0.08604502457704619,
+        "meanJG": 0.08606425888417353,
+        "incrementalEV": -65.57429644633058,
+        "phaseStates": 163
+      },
+      "noCards": {
+        "distribution": [
+          0.9316700960219482,
+          0.06832990397805212,
+          0,
+          0
+        ],
+        "successProbability": 0.06832990397805212,
+        "meanJG": 0.06832990397805212,
+        "incrementalEV": -72.66803840877915,
+        "phaseStates": 18
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.9127280929518595,
+          0.08725002449539485,
+          0.000021882552746750275,
+          0
+        ],
+        "successProbability": 0.0872719070481416,
+        "meanJG": 0.08729378960088835,
+        "incrementalEV": -65.08248415964465,
+        "phaseStates": 153
+      }
+    },
+    {
+      "distance": 12,
+      "startSpaceNumber": 29,
+      "startSpace": "水道会社",
+      "simulation": {
+        "seed": 1806474661,
+        "trials": 1000000,
+        "counts": [
+          944724,
+          54872,
+          404,
+          0
+        ],
+        "successProbability": 0.05527599999999999,
+        "meanJG": 0.05568,
+        "meanDiceJG": 0.037706,
+        "meanCardJG": 0.017974,
+        "ordinaryJGReceipts": 22.272,
+        "declaredJGReceiptsLessFee": -55.456,
+        "incrementalEV": -77.72800000000001,
+        "incrementalStandardError": 0.09242319274969112,
+        "incremental95HalfWidth": 0.18114612912559802
+      },
+      "enumeration": {
+        "distribution": [
+          0.9450218371554653,
+          0.054574263817699226,
+          0.000403396679870365,
+          5.023469650205762e-7
+        ],
+        "successProbability": 0.054978162844534606,
+        "meanJG": 0.05538256421833502,
+        "incrementalEV": -77.84697431266599,
+        "phaseStates": 517
+      },
+      "noCards": {
+        "distribution": [
+          0.9612482853223598,
+          0.03875171467764061,
+          0,
+          0
+        ],
+        "successProbability": 0.03875171467764061,
+        "meanJG": 0.03875171467764061,
+        "incrementalEV": -84.49931412894375,
+        "phaseStates": 16
+      },
+      "bothReleaseCardsHeld": {
+        "distribution": [
+          0.9439105828659774,
+          0.055658378639345724,
+          0.000430466935463996,
+          5.715592135345221e-7
+        ],
+        "successProbability": 0.05608941713402325,
+        "meanJG": 0.05652102718791432,
+        "incrementalEV": -77.39158912483427,
+        "phaseStates": 468
+      }
+    }
+  ]
+}
